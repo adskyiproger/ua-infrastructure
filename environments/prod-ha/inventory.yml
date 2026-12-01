@@ -86,3 +86,7 @@ all:
           labels:
             # Labels have index + 2 for backward compatibility with existing swarm setup
             role: data4
+    backup:
+      hosts:
+        backup0:
+          ansible_host: 10.19.160.6

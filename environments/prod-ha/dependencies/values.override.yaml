@@ -2,3 +2,14 @@
 # Use this file to customize helm chart behavior
 # Please make sure your custom changes doesn't conflict with values.yaml
 ##################################################################################
+postgres:
+  enabled: false
+rustfs:
+  enabled: false
+elasticsearch:
+  enabled: false
+  host: <k8s internal svc name>
+  port: 9200
+
+redis:
+  enabled: false
