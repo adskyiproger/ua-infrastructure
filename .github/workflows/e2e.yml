@@ -20,7 +20,7 @@ on:
         default: "development"
         type: choice
         options:
-          - ""
+          - prod-ha
       countryconfig-branch:
         description: "Branch, tag or commit of the country config repository (default: repository default branch)"
         required: false

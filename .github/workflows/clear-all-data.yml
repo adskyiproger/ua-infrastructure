@@ -9,7 +9,7 @@ on:
         default: "development"
         type: choice
         options:
-          - ""
+          - prod-ha
       data-cleanup-only:
         description: 'Run only the data-cleanup job'
         type: boolean
