@@ -3,6 +3,9 @@
 # Please make sure your custom changes doesn't conflict with values.yaml
 ##################################################################################
 
+network_policy:
+  egress_mode: private
+
 postgres:
   host: postgres-rw.opencrvs-postgres-prod-ha.svc.cluster.local
   port: 5432
