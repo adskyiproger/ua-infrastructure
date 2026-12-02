@@ -2,3 +2,19 @@
 # Use this file to customize helm chart behavior
 # Please make sure your custom changes doesn't conflict with values.yaml
 ##################################################################################
+
+postgres:
+  host: postgres-rw.opencrvs-postgres-prod-ha.svc.cluster.local
+  port: 5432
+  admin_user_secret_name: postgres-ha-admin-user
+elasticsearch:
+  host: elasticsearch-es-http.opencrvs-elasticsearch-prod-ha.svc.cluster.local
+  port: 9200
+  admin_user_secret_name: elasticsearch-ha-admin-user
+redis:
+  host: valkey-haproxy.opencrvs-redis-prod-ha.svc.cluster.local
+s3:
+  host: rustfs-svc.opencrvs-rustfs-prod-ha.svc.cluster.local
+  port: '3535'
+  protocol: http
+  users_secret: s3-ha-users
