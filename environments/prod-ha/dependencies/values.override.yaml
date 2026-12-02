@@ -6,7 +6,7 @@
 network_policy:
   allowed_namespaces:
     - opencrvs-elasticsearch-prod-ha
-
+  egress_mode: private
 postgres:
   enabled: false
 rustfs:
