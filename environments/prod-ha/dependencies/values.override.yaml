@@ -8,7 +8,8 @@ rustfs:
   enabled: false
 elasticsearch:
   enabled: false
-  host: <k8s internal svc name>
+  host: elasticsearch-es-http.opencrvs-elasticsearch-prod-ha.svc.cluster.local
+  admin_user_secret_name: elasticsearch-es-elastic-user
   port: 9200
 
 redis:
